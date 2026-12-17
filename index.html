@@ -6,15 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="sSYGKkNVerRz9-Q-mkri_MzdxyhAE-8yBGXOEYWGAoU">
     <meta name="theme-color" content="#F0EAE0">
-    <meta name="description" content="Dionis Totsila — PhD candidate at Inria HUCEBOT, working on vision-language models and bimanual whole-body control for humanoid robots.">
+    <meta name="description" content="Dionis Totsila — PhD student at Inria HUCEBOT, working on humanoid robots that follow everyday language and show people what they understood before acting.">
     <meta property="og:title" content="Dionis Totsila">
-    <meta property="og:description" content="PhD candidate at Inria HUCEBOT, working on vision-language models and bimanual whole-body control for humanoid robots.">
+    <meta property="og:description" content="PhD student at Inria HUCEBOT, working on humanoid robots that follow everyday language and show people what they understood before acting.">
     <meta property="og:image" content="https://dtotsila.github.io/assets/dt.png">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:site" content="@dionistotsila">
     <meta name="twitter:title" content="Dionis Totsila">
-    <meta name="twitter:description" content="PhD candidate at Inria HUCEBOT, working on vision-language models and bimanual whole-body control for humanoid robots.">
+    <meta name="twitter:description" content="PhD student at Inria HUCEBOT, working on humanoid robots that follow everyday language and show people what they understood before acting.">
     <meta name="twitter:image" content="https://dtotsila.github.io/assets/dt.png">
     <title>Dionis Totsila - Home</title>
     <link rel="icon" type="image/png" href="assets/Mini-Robot.png">
@@ -46,7 +46,7 @@
             "https://github.com/dtotsila",
             "https://twitter.com/dionistotsila"
         ],
-        "description": "PhD candidate at Inria HUCEBOT, working on vision-language models and bimanual whole-body control for humanoid robots."
+        "description": "PhD student at Inria HUCEBOT, working on humanoid robots that follow everyday language and show people what they understood before acting."
     }
     </script>
 </head>
@@ -58,53 +58,121 @@
         <a href="resume.html">Resume</a>
         <a href="videos.html">Videos</a>
     </nav>
-    <main>
+    <main class="home">
         <div class="container">
-            <div id="image-container">
-                <div id="generating-image-message">
-                    <p>Generating image...</p>
+
+            <section class="intro">
+                <figure class="intro__photo">
+                    <img src="assets/dt.png" alt="Dionis Totsila sitting in front of a humanoid robot whose gripper is holding a baguette" width="794" height="682">
+                    <figcaption>euROBIN demo, European Parliament, Sep 2026</figcaption>
+                </figure>
+
+                <div class="intro__text">
+                    <h1 class="intro__name">Dionis Totsila</h1>
+                    <div class="chat" aria-label="Introduction">
+                    <p class="bubble bubble--you">Hi! Who are you?</p>
+                    <p class="bubble bubble--me">
+                        I'm Dionis, a PhD student in the HUCEBOT team at Inria Nancy, working with
+                        <a href="https://members.loria.fr/SIvaldi/" target="_blank" rel="noopener noreferrer">Serena Ivaldi</a> and
+                        <a href="https://members.loria.fr/JBMouret/" target="_blank" rel="noopener noreferrer">Jean-Baptiste Mouret</a>.
+                    </p>
+                    <p class="bubble bubble--you">What do you work on?</p>
+                    <p class="bubble bubble--me">
+                        Getting humanoid robots to do what people ask in everyday words, like
+                        <q>put your hand 10&nbsp;cm behind the glass</q>, and letting the person check what
+                        the robot understood before it moves.
+                    </p>
+                    <p class="bubble bubble--you">Can I see?</p>
+                    <p class="bubble bubble--me">
+                        Sure, the <a href="videos.html">videos</a> are the best place to start.
+                        There are also <a href="publications.html">papers</a> and a <a href="resume.html">CV</a>.
+                    </p>
+                    </div>
                 </div>
-                <img id="profile-image" src="assets/dt.png" alt="Dionis Totsila" />
-            </div>
+            </section>
 
-            <div id="home-content" class="card bio-card">
-                <span class="meta-label">Prompt</span>
-                <p class="prompt-text">You are a biographer. Introduce Dionis Totsila in a short paragraph.</p>
-                <hr>
-                <span class="meta-label">Response</span>
-                <p id="dynamic-response">Generating content...</p>
-            </div>
+            <section class="home-block">
+                <h2>Things I've worked on</h2>
+                <ol class="worklist">
+                    <li class="work">
+                        <a class="work__thumb" href="videos.html#laserattention"><img src="assets/concept_figures/laser_attention.png" alt="" loading="lazy"></a>
+                        <div>
+                            <h3 class="work__title"><a href="https://hucebot.github.io/LaserAttention/" target="_blank" rel="noopener noreferrer">LaserAttention</a></h3>
+                            <p>The robot marks the spot it understood with a laser dot, so you can say <q>yes, there</q> or correct it before it acts.</p>
+                            <span class="work__meta">IEEE T-RO, 2026 · <a href="videos.html#laserattention">video</a></span>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <a class="work__thumb" href="videos.html#eurobin-parliament"><img src="assets/concept_figures/eurobin_tiago_pro.png" alt="" loading="lazy"></a>
+                        <div>
+                            <h3 class="work__title"><a href="https://hal.science/hal-05903305" target="_blank" rel="noopener noreferrer">A household robot at the European Parliament</a></h3>
+                            <p>I led our technical team as we put navigation, perception and manipulation together on a TIAGo Pro and ran it live in Brussels in September 2026.</p>
+                            <span class="work__meta">Submitted to RA-P · <a href="videos.html#eurobin-parliament">video</a> · <a href="videos.html#eurobin">earlier RA-P paper</a></span>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <a class="work__thumb" href="videos.html#words2contact"><img src="assets/concept_figures/words2contact.png" alt="" loading="lazy"></a>
+                        <div>
+                            <h3 class="work__title"><a href="https://hucebot.github.io/words2contact_website/" target="_blank" rel="noopener noreferrer">Words2Contact</a></h3>
+                            <p>Telling a humanoid where it can lean or put a hand for support, in plain words.</p>
+                            <span class="work__meta">IEEE-RAS Humanoids, 2024 · <a href="videos.html#words2contact">video</a></span>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <a class="work__thumb" href="videos.html#safe-bimanual-teleop"><img src="assets/concept_figures/safe_bimanual_teleop.png" alt="" loading="lazy"></a>
+                        <div>
+                            <h3 class="work__title"><a href="https://hucebot.github.io/vlm_safe_teleop_website/" target="_blank" rel="noopener noreferrer">Safe bimanual teleoperation</a></h3>
+                            <p>Two-arm teleoperation where a sentence tells the robot what it may touch and what to stay away from.</p>
+                            <span class="work__meta">IEEE Telepresence, 2025 · <a href="videos.html#safe-bimanual-teleop">video</a></span>
+                        </div>
+                    </li>
+                    <li class="work">
+                        <a class="work__thumb" href="videos.html#andps"><img src="assets/concept_figures/andps_v2.png" alt="" loading="lazy"></a>
+                        <div>
+                            <h3 class="work__title"><a href="https://nosalro.github.io/andps/" target="_blank" rel="noopener noreferrer">Autonomous Neural Dynamic Policies</a></h3>
+                            <p>Where it started, back in Patras: learning skills from a few demonstrations with policies that are stable by construction.</p>
+                            <span class="work__meta">IEEE RA-L, 2025 · <a href="videos.html#andps">video</a></span>
+                        </div>
+                    </li>
+                </ol>
+            </section>
 
-            <div class="social-media-container">
-                <a href="https://www.linkedin.com/in/dionis-totsila/" class="social-media-button linkedin"
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-solid fa-linkedin" title="Linked-in" aria-hidden="true"></i><span class="sr-only">Linked-in</span>
-                </a>
-                <a href="https://twitter.com/dionistotsila" class="social-media-button twitter"
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fa-brands fa-x-twitter" title="Twitter" aria-hidden="true"></i><span class="sr-only">Twitter</span>
-                </a>
-                <a href="https://scholar.google.com/citations?user=HrCRykUAAAAJ&hl=en" class="social-media-button scholar"
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-brands fa-google-scholar" title="Google Scholar" aria-hidden="true"></i><span class="sr-only">Google Scholar</span>
-                </a>
-                <a href="https://github.com/dtotsila" class="social-media-button github"
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-solid fa-github" title="Github" aria-hidden="true"></i><span class="sr-only">Github</span>
-                </a>
-                <a href="https://t.me/dtotsila" class="social-media-button telegram"
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-solid fa-telegram" title="Telegram" aria-hidden="true"></i><span class="sr-only">Telegram</span>
-                </a>
-                <a href="mailto:dionis.totsila@inria.fr" class="social-media-button email"
-                    target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-solid fa-envelope" title="Email" aria-hidden="true"></i><span class="sr-only">Email</span>
-                </a>
-            </div>
+            <section class="home-block">
+                <h2>Lately</h2>
+                <ul class="news-list">
+                    <li><span class="meta-label">Dec 2026</span><span>Defending my PhD thesis at the University of Lorraine on 18 December.</span></li>
+                    <li><span class="meta-label">Dec 2026</span><span>Our paper on the <a href="https://hal.science/hal-05903305" target="_blank" rel="noopener noreferrer">European Parliament robot system</a> is out as a preprint.</span></li>
+                    <li><span class="meta-label">Dec 2026</span><span><a href="https://hucebot.github.io/LaserAttention/" target="_blank" rel="noopener noreferrer">LaserAttention</a> was accepted in IEEE Transactions on Robotics.</span></li>
+                    <li><span class="meta-label">Oct 2026</span><span>Talked about robots and AI with <a href="videos.html#france-tv-interview">France TV (ICI Grand Est)</a>.</span></li>
+                    <li><span class="meta-label">Sep 2026</span><span>Led our technical team for the live <a href="videos.html#eurobin-parliament">euROBIN demo</a> at the European Parliament, where our TIAGo cleaned up a kitchen.</span></li>
+                    <li><span class="meta-label">Jul 2026</span><span>Tutorial chair at the AIxHRI Summer School in Nancy, where I also gave a lecture on <a href="videos.html#summer-school-vlm-hri">vision-language models in HRI</a> and a <a href="https://github.com/aixhri-summer-school-2026/Tutorial_02_Chat_with_your_robot" target="_blank" rel="noopener noreferrer">hands-on tutorial</a> running a local VLM, LLM and speech stack on a Reachy Mini.</span></li>
+                    <li><span class="meta-label">Oct 2025</span><span>Lead organizer of a <a href="https://humanoids-x-fm-2025.github.io" target="_blank" rel="noopener noreferrer">workshop on humanoids and foundation models</a> at Humanoids 2025 in Seoul (2 October).</span></li>
+                </ul>
+            </section>
+
+            <footer class="home-foot">
+                <p>Happy to chat about robots, language models or anything above: <a href="mailto:dionis.totsila@inria.fr">dionis.totsila@inria.fr</a></p>
+                <div class="social-media-container home-foot__social">
+                    <a href="https://scholar.google.com/citations?user=HrCRykUAAAAJ&hl=en" class="social-media-button scholar" target="_blank" rel="noopener noreferrer">
+                        <i class="fa fa-brands fa-google-scholar" title="Google Scholar" aria-hidden="true"></i><span class="sr-only">Google Scholar</span>
+                    </a>
+                    <a href="https://github.com/dtotsila" class="social-media-button github" target="_blank" rel="noopener noreferrer">
+                        <i class="fa fa-solid fa-github" title="GitHub" aria-hidden="true"></i><span class="sr-only">GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/dionis-totsila/" class="social-media-button linkedin" target="_blank" rel="noopener noreferrer">
+                        <i class="fa fa-solid fa-linkedin" title="LinkedIn" aria-hidden="true"></i><span class="sr-only">LinkedIn</span>
+                    </a>
+                    <a href="https://twitter.com/dionistotsila" class="social-media-button twitter" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-x-twitter" title="X / Twitter" aria-hidden="true"></i><span class="sr-only">X / Twitter</span>
+                    </a>
+                    <a href="https://t.me/dtotsila" class="social-media-button telegram" target="_blank" rel="noopener noreferrer">
+                        <i class="fa fa-solid fa-telegram" title="Telegram" aria-hidden="true"></i><span class="sr-only">Telegram</span>
+                    </a>
+                </div>
+            </footer>
+
         </div>
     </main>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <script src="js/app.js"></script>
 </body>
 
 </html>
