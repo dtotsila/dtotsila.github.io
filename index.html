@@ -62,48 +62,108 @@
         <div class="container">
 
             <section class="intro">
+                <div class="intro__text">
+                    <h1 class="intro__name">Dionis Totsila</h1>
+                    <p>
+                        I'm a robotics researcher. I did my PhD in the HUCEBOT team at Inria Nancy, with
+                        <a href="https://members.loria.fr/SIvaldi/" target="_blank" rel="noopener noreferrer">Serena Ivaldi</a> and
+                        <a href="https://members.loria.fr/JBMouret/" target="_blank" rel="noopener noreferrer">Jean-Baptiste Mouret</a>.
+                    </p>
+                    <p>
+                        I work on getting humanoid robots to do what people ask in everyday words, and on letting
+                        the person check what the robot understood before it moves.
+                    </p>
+                    <p>
+                        The <a href="videos.html">videos</a> are the best place to start.
+                        There are also <a href="publications.html">papers</a> and a <a href="resume.html">CV</a>.
+                    </p>
+                </div>
                 <figure class="intro__photo">
                     <img src="assets/dt.png" alt="Dionis Totsila sitting in front of a humanoid robot whose gripper is holding a baguette" width="794" height="682">
                     <figcaption>euROBIN demo, European Parliament, Sep 2026</figcaption>
                 </figure>
-
-                <div class="intro__text">
-                    <h1 class="intro__name">Dionis Totsila</h1>
-                    <div class="chat" aria-label="Introduction">
-                    <p class="bubble bubble--you">Hi! Who are you?</p>
-                    <p class="bubble bubble--me">
-                        I'm Dionis, a robotics researcher. I did my PhD in the HUCEBOT team at Inria Nancy, with
-                        <a href="https://members.loria.fr/SIvaldi/" target="_blank" rel="noopener noreferrer">Serena Ivaldi</a> and
-                        <a href="https://members.loria.fr/JBMouret/" target="_blank" rel="noopener noreferrer">Jean-Baptiste Mouret</a>.
-                    </p>
-                    <p class="bubble bubble--you">What do you work on?</p>
-                    <p class="bubble bubble--me">
-                        Getting humanoid robots to do what people ask in everyday words, like
-                        <q>put your hand 10&nbsp;cm behind the glass</q>, and letting the person check what
-                        the robot understood before it moves.
-                    </p>
-                    <p class="bubble bubble--you">Can I see?</p>
-                    <p class="bubble bubble--me">
-                        Sure, the <a href="videos.html">videos</a> are the best place to start.
-                        There are also <a href="publications.html">papers</a> and a <a href="resume.html">CV</a>.
-                    </p>
-                    </div>
-                </div>
             </section>
 
+            <figure class="ja-fig">
+                <svg id="joint-attention" class="ja" viewBox="0 40 860 526" role="img" aria-label="Animation. A person points at one of two identical cups and says: pass me that cup. The robot follows their gaze, looks at the same cup and asks: this one? They look at each other, and the person says: yes." xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <marker id="ah" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="12" refY="10" orient="auto-start-reverse">
+                      <path d="M3,3 L15,10 L3,17" fill="none" stroke="#8B6F47" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </marker>
+                    <clipPath id="clipL"><rect x="200" y="140" width="460" height="46"/></clipPath>
+                  </defs>
+
+                    <g id="scene">
+                    <circle id="halo" cx="345" cy="402" r="50" fill="#F1DB9E"/>
+                    <rect x="236" y="430" width="388" height="14" rx="7" fill="#D6C9AF" stroke="#4E473D" stroke-width="4"/>
+                    <path class="ln" d="M272,446 L272,556 M588,446 L588,556"/>
+                    <g transform="translate(345,430)"><g id="cupA">
+                      <path class="card" stroke-width="4" d="M-22,-50 L22,-50 L19,-7 Q18,0 11,0 L-11,0 Q-18,0 -19,-7 Z"/>
+                      <path class="ln" stroke-width="4" d="M21,-41 C39,-41 39,-15 20,-15"/>
+                    </g></g>
+                    <g transform="translate(515,430)"><g id="cupB">
+                      <path class="card" stroke-width="4" d="M-22,-50 L22,-50 L19,-7 Q18,0 11,0 L-11,0 Q-18,0 -19,-7 Z"/>
+                      <path class="ln" stroke-width="4" d="M21,-41 C39,-41 39,-15 20,-15"/>
+                    </g></g>
+                  </g>
+
+                    <path id="arm" class="ln" stroke-width="6" d="M168,344 L262,366"/>
+                  <circle id="hand" cx="262" cy="366" r="7" fill="#4E473D"/>
+                  <path id="pGaze" class="gaze" stroke="#4E473D" d="M160,268 L328,370"/>
+                  <path id="rLook" class="gaze" stroke="#8B6F47" d="M694,236 L170,252"/>
+                  <path id="rGaze" class="gaze" stroke="#8B6F47" d="M698,250 L366,372"/>
+
+                    <g transform="translate(120,262)"><g id="person" class="in">
+                    <circle class="card" cy="-10" r="40"/>
+                    <g id="pEyes"><circle cx="-13" cy="-13" r="4.6" fill="#4E473D"/><circle cx="13" cy="-13" r="4.6" fill="#4E473D"/></g>
+                    <path class="ln" d="M-62,150 C-62,82 -34,62 0,62 C34,62 62,82 62,150"/>
+                  </g></g>
+
+                    <g transform="translate(740,262)"><g id="robot" class="in">
+                    <rect class="card" x="-44" y="-64" width="88" height="62" rx="15"/>
+                    <g id="rEyes"><circle cx="-16" cy="-33" r="6" fill="#4E473D"/><circle cx="16" cy="-33" r="6" fill="#4E473D"/></g>
+                    <rect class="card" x="-56" y="10" width="112" height="128" rx="16"/>
+                    <path class="ln" d="M-56,30 L-88,104 M56,30 L88,104"/>
+                  </g></g>
+
+                    <path id="arc" class="ln" style="stroke:#8B6F47" stroke-width="4.5" d="M154,206 C300,112 560,112 708,194"/>
+                  <g clip-path="url(#clipL)"><text id="lab" x="431" y="176" text-anchor="middle" font-size="27" font-weight="bold" style="fill:#6E5636">Joint attention</text></g>
+
+                    <g transform="translate(160,92)"><g id="pBub" class="in">
+                    <path class="bub" d="M-122,-34 Q-136,-34 -136,-20 L-136,16 Q-136,30 -122,30 L-62,30 L-50,62 L-34,30 L122,30 Q136,30 136,16 L136,-20 Q136,-34 122,-34 Z"/>
+                    <text class="say" y="6" text-anchor="middle">&#8220;Pass me that cup.&#8221;</text>
+                  </g></g>
+                  <g transform="translate(160,92)"><g id="yBub" class="in">
+                    <path class="bub" d="M-52,-34 Q-66,-34 -66,-20 L-66,16 Q-66,30 -52,30 L-46,30 L-40,62 L-22,30 L52,30 Q66,30 66,16 L66,-20 Q66,-34 52,-34 Z"/>
+                    <text class="say" y="6" text-anchor="middle">&#8220;Yes.&#8221;</text>
+                  </g></g>
+                  <g transform="translate(730,96)"><g id="rBub" class="in">
+                    <path class="bub" d="M-86,-34 Q-100,-34 -100,-20 L-100,16 Q-100,30 -86,30 L0,30 L12,62 L28,30 L86,30 Q100,30 100,16 L100,-20 Q100,-34 86,-34 Z"/>
+                    <text class="say" y="6" text-anchor="middle">&#8220;This one?&#8221;</text>
+                  </g></g>
+                </svg>
+                <figcaption>
+                    <span>Joint attention, from my defense slides. The robot shows which cup it understood and waits for a yes.</span>
+                    <button type="button" class="text-btn" id="ja-replay" hidden>Replay</button>
+                </figcaption>
+            </figure>
+
             <section class="home-block">
-                <h2>Things I've worked on</h2>
+                <div class="home-block__head">
+                    <h2>Things I've worked on</h2>
+                    <button type="button" class="text-btn" id="clips-toggle" hidden>Pause clips</button>
+                </div>
                 <ol class="worklist">
                     <li class="work">
-                        <a class="work__thumb" href="videos.html#laserattention"><img src="assets/concept_figures/laser_attention.png" alt="" loading="lazy"></a>
+                        <a class="work__thumb" href="videos.html#laserattention" aria-label="LaserAttention video"><video class="clip" src="assets/clips/laserattention.mp4" poster="assets/clips/laserattention.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                         <div>
                             <h3 class="work__title"><a href="https://hucebot.github.io/LaserAttention/" target="_blank" rel="noopener noreferrer">LaserAttention</a></h3>
                             <p>The robot marks the spot it understood with a laser dot, so you can say <q>yes, there</q> or correct it before it acts.</p>
-                            <span class="work__meta">IEEE T-RO, 2026 · <a href="videos.html#laserattention">video</a></span>
+                            <span class="work__meta">IEEE T-RO, 2026 · <a href="videos.html#laserattention">video</a> · clip sped up ×5</span>
                         </div>
                     </li>
                     <li class="work">
-                        <a class="work__thumb" href="videos.html#eurobin-parliament"><img src="assets/concept_figures/eurobin_tiago_pro.png" alt="" loading="lazy"></a>
+                        <a class="work__thumb" href="videos.html#eurobin-parliament" aria-label="European Parliament demo video"><video class="clip" src="assets/clips/parliament.mp4" poster="assets/clips/parliament.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                         <div>
                             <h3 class="work__title"><a href="https://hal.science/hal-05903305" target="_blank" rel="noopener noreferrer">A household robot at the European Parliament</a></h3>
                             <p>I led our technical team as we put navigation, perception and manipulation together on a TIAGo Pro and ran it live in Brussels in September 2026.</p>
@@ -111,7 +171,7 @@
                         </div>
                     </li>
                     <li class="work">
-                        <a class="work__thumb" href="videos.html#words2contact"><img src="assets/concept_figures/words2contact.png" alt="" loading="lazy"></a>
+                        <a class="work__thumb" href="videos.html#words2contact" aria-label="Words2Contact video"><video class="clip" src="assets/clips/words2contact.mp4" poster="assets/clips/words2contact.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                         <div>
                             <h3 class="work__title"><a href="https://hucebot.github.io/words2contact_website/" target="_blank" rel="noopener noreferrer">Words2Contact</a></h3>
                             <p>Telling a humanoid where it can lean or put a hand for support, in plain words.</p>
@@ -119,7 +179,7 @@
                         </div>
                     </li>
                     <li class="work">
-                        <a class="work__thumb" href="videos.html#safe-bimanual-teleop"><img src="assets/concept_figures/safe_bimanual_teleop.png" alt="" loading="lazy"></a>
+                        <a class="work__thumb" href="videos.html#safe-bimanual-teleop" aria-label="Bimanual teleoperation video"><video class="clip" src="assets/clips/teleop.mp4" poster="assets/clips/teleop.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                         <div>
                             <h3 class="work__title"><a href="https://hucebot.github.io/vlm_safe_teleop_website/" target="_blank" rel="noopener noreferrer">Safe bimanual teleoperation</a></h3>
                             <p>Two-arm teleoperation where a sentence tells the robot what it may touch and what to stay away from.</p>
@@ -127,7 +187,7 @@
                         </div>
                     </li>
                     <li class="work">
-                        <a class="work__thumb" href="videos.html#andps"><img src="assets/concept_figures/andps_v2.png" alt="" loading="lazy"></a>
+                        <a class="work__thumb" href="videos.html#andps" aria-label="Autonomous Neural Dynamic Policies video"><img src="assets/concept_figures/andps_v2.png" alt="" loading="lazy"></a>
                         <div>
                             <h3 class="work__title"><a href="https://nosalro.github.io/andps/" target="_blank" rel="noopener noreferrer">Autonomous Neural Dynamic Policies</a></h3>
                             <p>Where it started, back in Patras: learning skills from a few demonstrations with policies that are stable by construction.</p>
@@ -173,6 +233,8 @@
 
         </div>
     </main>
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/home.js"></script>
 </body>
 
 </html>

@@ -578,11 +578,11 @@ main {
 }
 
 /* ==========================================================================
-   Home — a short conversation, in the style of the LaserAttention bubbles
+   Home
    ========================================================================== */
 .intro {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 1.35fr 1fr;
   gap: var(--space-12);
   align-items: center;
   margin-bottom: var(--space-12);
@@ -597,45 +597,6 @@ main {
   border: 1px solid var(--ink-border);
 }
 
-.chat { display: flex; flex-direction: column; gap: var(--space-3); }
-
-.bubble {
-  position: relative;
-  max-width: 88%;
-  margin: 0;
-  padding: 0.7rem 1rem;
-  line-height: 1.55;
-  border-radius: 16px;
-  animation: bubble-in 0.35s ease both;
-}
-.bubble--you {
-  align-self: flex-start;
-  font-family: var(--font-display);
-  font-style: italic;
-  color: var(--ink-700);
-  background: var(--bone-200);
-  border-bottom-left-radius: 4px;
-}
-.bubble--me {
-  align-self: flex-end;
-  background: var(--bone-50);
-  border: 1px solid var(--ink-border);
-  border-bottom-right-radius: 4px;
-  box-shadow: var(--shadow-sm);
-}
-.bubble q { font-style: italic; }
-
-.chat .bubble:nth-child(2) { animation-delay: 0.25s; }
-.chat .bubble:nth-child(3) { animation-delay: 0.6s; }
-.chat .bubble:nth-child(4) { animation-delay: 0.85s; }
-.chat .bubble:nth-child(5) { animation-delay: 1.2s; }
-.chat .bubble:nth-child(6) { animation-delay: 1.45s; }
-
-@keyframes bubble-in {
-  from { opacity: 0; transform: translateY(6px); }
-  to   { opacity: 1; transform: none; }
-}
-
 /* Sections */
 .home-block { margin-bottom: var(--space-12); }
 .home-block h2 { margin: 0 0 var(--space-4); }
@@ -643,7 +604,7 @@ main {
 .worklist { list-style: none; margin: 0; padding: 0; }
 .work {
   display: grid;
-  grid-template-columns: 132px 1fr;
+  grid-template-columns: 240px 1fr;
   gap: var(--space-6);
   align-items: start;
   padding: var(--space-6) 0;
@@ -652,13 +613,13 @@ main {
 .work:first-child { border-top: none; padding-top: var(--space-2); }
 .work__thumb {
   display: block;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   background: #FFFFFF;
   border: 1px solid var(--ink-border);
   border-radius: var(--radius-sm);
   overflow: hidden;
 }
-.work__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.work__thumb img, .work__thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .work__title { font-size: 1.15rem; font-weight: 600; margin: 0 0 var(--space-1); }
 .work__title a { color: var(--ink-900); text-decoration: none; }
 .work__title a:hover { color: var(--accent-700); }
@@ -691,13 +652,9 @@ main {
 @media (max-width: 768px) {
   .intro { grid-template-columns: 1fr; gap: var(--space-6); }
   .intro__photo { max-width: 300px; }
-  .bubble { max-width: 94%; }
-  .work { grid-template-columns: 88px 1fr; gap: var(--space-4); }
+  .work { grid-template-columns: 1fr; gap: var(--space-3); }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .bubble { animation: none; }
-}
 
 .intro__name {
   font-size: 1.9rem;
@@ -713,3 +670,23 @@ main {
   color: var(--ink-500);
   margin-top: var(--space-2);
 }
+
+.intro__text p { font-size: 1.08rem; margin: 0 0 var(--space-4); }
+
+/* Joint attention animation */
+.ja-fig { margin: 0 0 var(--space-12); padding: var(--space-6) 0 var(--space-4); border-top: 1px solid var(--ink-border); border-bottom: 1px solid var(--ink-border); }
+.ja { display: block; width: 100%; max-width: 660px; height: auto; margin: 0 auto; }
+.ja text { fill: var(--ink-900); font-family: var(--font-body); }
+.ja .ln { fill: none; stroke: var(--ink-700); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.ja .card { fill: var(--bone-50); stroke: var(--ink-700); stroke-width: 5; stroke-linejoin: round; box-shadow: none; }
+.ja .gaze { fill: none; stroke-width: 5; stroke-linecap: round; }
+.ja .bub { fill: var(--bone-50); stroke: var(--bone-300); stroke-width: 2.5; stroke-linejoin: round; }
+.ja .say { font-family: var(--font-display); font-size: 25px; font-style: italic; }
+.ja .in { transform-box: fill-box; transform-origin: 50% 60%; }
+.ja #pBub { opacity: 0; } /* without scripts, show the last frame */
+.ja-fig figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); margin-top: var(--space-4); font-size: 0.9rem; line-height: 1.5; color: var(--ink-700); }
+
+.home-block__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); }
+.text-btn { flex: none; padding: var(--space-1) 0; font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-700); background: none; border: none; border-bottom: 1px solid var(--ink-border-strong); cursor: pointer; }
+.text-btn:hover { border-color: var(--accent-700); }
+.text-btn[hidden] { display: none; }
