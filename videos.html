@@ -20,21 +20,29 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=ebfd0b69" />
+  <link rel="stylesheet" href="css/style.css?v=45f6e507" />
 </head>
 <body>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="publications.html">Publications</a>
-    <a href="resume.html">Resume</a>
-    <a href="videos.html">Videos</a>
-  </nav>
+  <header class="top">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="resume.html">Resume</a>
+      <a href="videos.html">Videos</a>
+    </nav>
+    <div class="jump" role="navigation" aria-label="Sections on this page">
+      <a href="#papers">Papers</a>
+      <a href="#interviews">Interviews</a>
+      <a href="#lectures">Lectures</a>
+    </div>
+  </header>
 
   <main>
     <div class="container">
       <h1>Videos</h1>
-      <p class="video-intro">Robots doing real tasks, from the papers behind them. Click a video to play it here.</p>
+      <p class="video-intro">Robot videos from my papers, plus interviews and lectures. Click a video to play it here.</p>
 
+      <h2 class="video-section" id="papers">Papers</h2>
       <div class="video-list">
 
         <article class="video-row" id="eurobin-parliament">
@@ -46,7 +54,7 @@
           </button>
           <div class="video-row__body">
             <span class="meta-label">euROBIN · European Parliament, Brussels · Sep 2026</span>
-            <h2 class="video-row__title">euROBIN Final Demonstration</h2>
+            <h3 class="video-row__title">euROBIN Final Demonstration</h3>
             <p class="video-row__desc">The robot's point of view during the live multi-robot household demo at the European Parliament, alongside DLR's Justin and KIT's ARMAR-7: fridge, table and sink tasks in front of the audience. Sped up 5&times;.</p>
             <span class="tag">Demo lead</span>
             <div class="video-row__links">
@@ -65,7 +73,7 @@
           </button>
           <div class="video-row__body">
             <span class="meta-label">IEEE Transactions on Robotics · Accepted Dec 2026</span>
-            <h2 class="video-row__title">LaserAttention</h2>
+            <h3 class="video-row__title">LaserAttention</h3>
             <p class="video-row__desc">Vision-language models for joint attention: the Talos humanoid turns spatial instructions like "place your right hand 10&nbsp;cm behind the glass" into a target, shows it before acting, and checks with the person.</p>
             <span class="tag">First author</span>
             <div class="video-row__links">
@@ -85,7 +93,7 @@
           </button>
           <div class="video-row__body">
             <span class="meta-label">IEEE Robotics and Automation Practice · 2026</span>
-            <h2 class="video-row__title">From Vocal Instructions to Household Tasks</h2>
+            <h3 class="video-row__title">From Vocal Instructions to Household Tasks</h3>
             <p class="video-row__desc">Spoken instructions turned into complete household tasks on Inria's TIAGo++ mobile manipulator, in the euROBIN Service Robots Coopetition.</p>
             <span class="tag">Co-first author</span>
             <div class="video-row__links">
@@ -104,7 +112,7 @@
           </button>
           <div class="video-row__body">
             <span class="meta-label">IEEE-RAS Humanoids · 2024</span>
-            <h2 class="video-row__title">Words2Contact</h2>
+            <h3 class="video-row__title">Words2Contact</h3>
             <p class="video-row__desc">The Talos humanoid works out where to place its support contacts from verbal instructions, using foundation models.</p>
             <span class="tag">First author</span>
             <div class="video-row__links">
@@ -123,7 +131,7 @@
           </button>
           <div class="video-row__body">
             <span class="meta-label">IEEE Conference on Telepresence · 2025</span>
-            <h2 class="video-row__title">Safe Bimanual Teleoperation</h2>
+            <h3 class="video-row__title">Safe Bimanual Teleoperation</h3>
             <p class="video-row__desc">Two-arm teleoperation where natural-language instructions tell the robot what it may and may not collide with.</p>
             <span class="tag">First author</span>
             <div class="video-row__links">
@@ -142,7 +150,7 @@
           </button>
           <div class="video-row__body">
             <span class="meta-label">IEEE RA-L · 2025 · Presented at IROS 2025</span>
-            <h2 class="video-row__title">Sensorimotor Learning with Stability Guarantees</h2>
+            <h3 class="video-row__title">Sensorimotor Learning with Stability Guarantees</h3>
             <p class="video-row__desc">Autonomous Neural Dynamic Policies: neural policies learned from demonstrations that are stable by construction, shown here on tasks including a quadruped following a path learned from 8 teleoperated demonstrations.</p>
             <span class="tag">Co-first author</span>
             <div class="video-row__links">
@@ -154,26 +162,8 @@
 
       </div>
 
-      <h2 class="video-section">Talks &amp; Interviews</h2>
+      <h2 class="video-section" id="interviews">Interviews</h2>
       <div class="video-list">
-
-        <article class="video-row" id="summer-school-vlm-hri">
-          <button class="video-row__media" data-video-id="0SjxWTWUxRU" data-title="Vision-Language Models in HRI: From Fundamentals to Semantic Reasoning" aria-label="Play video: Vision-Language Models in HRI: From Fundamentals to Semantic Reasoning">
-            <img src="assets/video_thumbs/0SjxWTWUxRU.jpg" alt="" loading="lazy">
-            <span class="video-row__play" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>
-            </span>
-          </button>
-          <div class="video-row__body">
-            <span class="meta-label">AIxHRI Summer School · Nancy · Jul 2026</span>
-            <h3 class="video-row__title">Vision-Language Models in HRI</h3>
-            <p class="video-row__desc">My summer-school lecture: how vision-language models work, and how to use them for semantic reasoning in human-robot interaction.</p>
-            <span class="tag">Lecture</span>
-            <div class="video-row__links">
-              <a href="https://www.youtube.com/watch?v=0SjxWTWUxRU" target="_blank" rel="noopener noreferrer">YouTube</a>
-            </div>
-          </div>
-        </article>
 
         <article class="video-row" id="france-tv-interview">
           <button class="video-row__media" data-video-id="rBb3T-mfbX0" data-title="L'ère de l'IA : des robots boostés à l'IA (France TV – ICI Grand Est)" aria-label="Play video: France TV interview on AI-powered robots">
@@ -211,9 +201,51 @@
           </div>
         </article>
 
+        <article class="video-row" id="your-career-podcast">
+          <button class="video-row__media" data-video-id="d1enAbcntjU" data-title="Ερευνητής στην Τεχνητή Νοημοσύνη και τη Ρομποτική" aria-label="Play video: Your Career podcast, in Greek">
+            <img src="assets/video_thumbs/d1enAbcntjU.jpg" alt="" loading="lazy">
+            <span class="video-row__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>
+            </span>
+          </button>
+          <div class="video-row__body">
+            <span class="meta-label">Your Career · Podcast · Mar 2025</span>
+            <h3 class="video-row__title">Podcast on Working in AI and Robotics</h3>
+            <p class="video-row__desc"><em lang="el">Ερευνητής στην Τεχνητή Νοημοσύνη και τη Ρομποτική</em> (Researcher in AI and robotics): a half-hour conversation for a Greek career guidance centre, in Greek.</p>
+            <span class="tag">Podcast</span>
+            <div class="video-row__links">
+              <a href="https://www.youtube.com/watch?v=d1enAbcntjU" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <h2 class="video-section" id="lectures">Lectures</h2>
+      <div class="video-list">
+
+        <article class="video-row" id="summer-school-vlm-hri">
+          <button class="video-row__media" data-video-id="0SjxWTWUxRU" data-title="Vision-Language Models in HRI: From Fundamentals to Semantic Reasoning" aria-label="Play video: Vision-Language Models in HRI: From Fundamentals to Semantic Reasoning">
+            <img src="assets/video_thumbs/0SjxWTWUxRU.jpg" alt="" loading="lazy">
+            <span class="video-row__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>
+            </span>
+          </button>
+          <div class="video-row__body">
+            <span class="meta-label">AIxHRI Summer School · Nancy · Jul 2026</span>
+            <h3 class="video-row__title">Vision-Language Models in HRI</h3>
+            <p class="video-row__desc">My summer-school lecture: how vision-language models work, and how to use them for semantic reasoning in human-robot interaction.</p>
+            <span class="tag">Lecture</span>
+            <div class="video-row__links">
+              <a href="https://www.youtube.com/watch?v=0SjxWTWUxRU" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
   </main>
   <script src="js/videos.js"></script>
+  <script src="js/jump.js?v=f16e6282"></script>
 </body>
 </html>
