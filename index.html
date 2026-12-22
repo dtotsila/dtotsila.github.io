@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=45f6e507">
+    <link rel="stylesheet" href="css/style.css?v=b8668307">
     <script src="https://kit.fontawesome.com/ef70d6365d.js" crossorigin="anonymous"></script>
     <script type="application/ld+json">
     {
@@ -53,7 +53,7 @@
 
 <body>
     <nav>
-        <a href="index.html">Home</a>
+        <a href="index.html" aria-current="page">Home</a>
         <a href="publications.html">Publications</a>
         <a href="resume.html">Resume</a>
         <a href="videos.html">Videos</a>
@@ -187,7 +187,7 @@
                         </div>
                     </li>
                     <li class="work">
-                        <a class="work__thumb" href="videos.html#andps" aria-label="Autonomous Neural Dynamic Policies video"><img src="assets/concept_figures/andps_v2.png" alt="" loading="lazy"></a>
+                        <a class="work__thumb" href="videos.html#andps" aria-label="Autonomous Neural Dynamic Policies video"><video class="clip" src="assets/clips/andps.mp4" poster="assets/clips/andps.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                         <div>
                             <h3 class="work__title"><a href="https://nosalro.github.io/andps/" target="_blank" rel="noopener noreferrer">Autonomous Neural Dynamic Policies</a></h3>
                             <p>Where it started, back in Patras: learning skills from a few demonstrations with policies that are stable by construction.</p>
@@ -234,7 +234,8 @@
         </div>
     </main>
     <script src="js/vendor/gsap.min.js"></script>
-    <script src="js/home.js?v=ebfd0b69"></script>
+    <script src="js/clips.js?v=47601b79"></script>
+    <script src="js/home.js?v=1b473856"></script>
 </body>
 
 </html>

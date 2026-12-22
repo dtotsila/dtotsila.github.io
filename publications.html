@@ -23,15 +23,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=45f6e507">
-    <script src="https://kit.fontawesome.com/ef70d6365d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/style.css?v=b8668307">
 </head>
 
 <body>
     <header class="top">
         <nav>
+            <a class="nav-name" href="index.html">Dionis Totsila</a>
             <a href="index.html">Home</a>
-            <a href="publications.html">Publications</a>
+            <a href="publications.html" aria-current="page">Publications</a>
             <a href="resume.html">Resume</a>
             <a href="videos.html">Videos</a>
         </nav>
@@ -46,194 +46,114 @@
     </header>
 
     <main>
-        <div class="container">
+        <div class="container container--wide">
             <h1>Publications</h1>
-            <p class="scholar-stats">
-                <a href="https://scholar.google.com/citations?user=HrCRykUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-            </p>
+            <div class="pub-intro">
+                <p>Click a figure to see it at full size. The list is also on <a href="https://scholar.google.com/citations?user=HrCRykUAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
+                <button type="button" class="text-btn" id="clips-toggle" hidden>Pause clips</button>
+            </div>
 
             <h2 id="preprints">Pre-prints (Under Review)</h2>
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/eurobin_tiago_pro.png" alt="TIAGo Pro in a kitchen during the European Parliament demonstration, annotated with its tasks: navigate, open/close fridge, pick objects, 6D pose estimation and visualization" loading="lazy">
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/eurobin_tiago_pro.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/eurobin_tiago_pro.png" alt="TIAGo Pro in a kitchen during the European Parliament demonstration, annotated with its tasks: navigate, open/close fridge, pick objects, 6D pose estimation and visualization" width="1030" height="800" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">An Integrated Mobile Manipulation System for Autonomous Household Tasks</h3>
+                    <p class="paper-auth"><em>Dionis Totsila</em>, Raphael Lorenzo, Phani-Teja Singamaneni, Ioannis Loizou, Amaury Saint-Jore,
+                        Constantinos Tsakonas, Robert Antaluca, Enrico Mingo Hoffman, Jean-Baptiste Mouret, Serena Ivaldi</p>
+                    <p class="paper__venue">Submitted to IEEE Robotics and Automation Practice (RA-P)</p>
+                    <div class="paper__links"><a href="https://hal.science/hal-05903305" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="videos.html#eurobin-parliament">Video</a></div>
+                    <a class="paper__clip" href="videos.html#eurobin-parliament" aria-label="European Parliament demo video"><video class="clip" src="assets/clips/parliament.mp4" poster="assets/clips/parliament.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                 </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        An Integrated Mobile Manipulation System for Autonomous Household Tasks
-                    </div>
-                    <div class="paper-auth">
-                        <em>Dionis Totsila</em>, Raphael Lorenzo, Phani-Teja Singamaneni, Ioannis Loizou, Amaury Saint-Jore,
-                        Constantinos Tsakonas, Robert Antaluca, Enrico Mingo Hoffman, Jean-Baptiste Mouret, Serena Ivaldi
-                    </div>
-                    <span class="meta-label">Submitted to IEEE Robotics and Automation Practice (RA-P)</span>
-                    <div class="paper-urls">
-                        <a href="https://hal.science/hal-05903305" class="fa-urls" target="_blank" rel="noopener noreferrer" title="Preprint (HAL)"><i class="fa-solid fa-file-pdf"></i></a>
-                        <a href="videos.html#eurobin-parliament" class="fa-urls" title="Demo video"><i class="fa-solid fa-video"></i></a>
-                    </div>
-                </div>
-            </div>
+            </article>
 
             <h2 id="journals">Peer-reviewed Journal Papers</h2>
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/laser_attention.png" alt="LaserAttention pipeline: VLM-based human-intent extraction and 3D segmentation feeding an LLM spatial reasoning and control module, demonstrated on the Talos humanoid placing its hand at a target on a table" loading="lazy">
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/laser_attention.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/laser_attention.png" alt="LaserAttention pipeline: VLM-based human-intent extraction and 3D segmentation feeding an LLM spatial reasoning and control module, demonstrated on the Talos humanoid placing its hand at a target on a table" width="2300" height="1423" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">LaserAttention: Vision-Language Models for Joint Attention in Human-Robot Interaction</h3>
+                    <p class="paper-auth"><em>Dionis Totsila</em>, Clemente Donoso, Quentin Rouxel, Jean-Baptiste Mouret, Serena Ivaldi</p>
+                    <p class="paper__venue">IEEE Transactions on Robotics (T-RO), 2026 · Accepted, to appear</p>
+                    <div class="paper__links"><a href="https://hal.science/hal-05766960" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="videos.html#laserattention">Video</a> <a href="https://github.com/hucebot/LaserAttention" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://hucebot.github.io/LaserAttention/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    <a class="paper__clip" href="videos.html#laserattention" aria-label="LaserAttention video"><video class="clip" src="assets/clips/laserattention.mp4" poster="assets/clips/laserattention.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
+                    <span class="paper__note">Clip sped up ×5</span>
                 </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        LaserAttention: Vision-Language Models for Joint Attention in Human-Robot Interaction
-                    </div>
-                    <div class="paper-auth">
-                        <em>Dionis Totsila</em>, Clemente Donoso, Quentin Rouxel, Jean-Baptiste Mouret, Serena Ivaldi
-                    </div>
-                    <span class="meta-label">IEEE Transactions on Robotics (T-RO), 2026 · Accepted, to appear</span>
-                    <div class="paper-urls">
-                        <a href="https://hal.science/hal-05766960" class="fa-urls" target="_blank" rel="noopener noreferrer" title="Preprint (HAL)"><i class="fa-solid fa-file-pdf"></i></a>
-                        <a href="videos.html#laserattention" class="fa-urls" title="Video"><i class="fa-solid fa-video"></i></a>
-                        <a href="https://github.com/hucebot/LaserAttention" class="fa-urls" target="_blank" rel="noopener noreferrer" title="Code"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://hucebot.github.io/LaserAttention/" class="fa-urls" target="_blank" rel="noopener noreferrer" title="Project website"><i class="fa-solid fa-globe"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/eurobin_rap.png" alt="euROBIN Tiago++ service robot diagram" loading="lazy">
-                </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        From Vocal Instructions to Household Tasks: The Inria Tiago++ in the euROBIN Service Robots Coopetition
-                    </div>
-                    <div class="paper-auth">
-                        Fabio Amadio*, Clemente Donoso*, <em>Dionis Totsila*</em>, Raphael Lorenzo, Quentin Rouxel,
+            </article>
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/eurobin_rap.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/eurobin_rap.png" alt="euROBIN Tiago++ service robot diagram" width="1309" height="827" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">From Vocal Instructions to Household Tasks: The Inria Tiago++ in the euROBIN Service Robots Coopetition</h3>
+                    <p class="paper-auth">Fabio Amadio*, Clemente Donoso*, <em>Dionis Totsila*</em>, Raphael Lorenzo, Quentin Rouxel,
                         Olivier Rochel, Enrico Mingo Hoffman, Jean-Baptiste Mouret, Serena Ivaldi
-                        <br>(* indicates equal contribution)
-                    </div>
-                    <span class="meta-label">IEEE Robotics and Automation Practice (RA-P), 2026</span>
-                    <div class="paper-urls">
-                        <a href="https://arxiv.org/pdf/2412.17861" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i></a>
-                        <a href="https://www.youtube.com/watch?v=5mSIYuH4Mdk" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
-                    </div>
+                        <br>(* indicates equal contribution)</p>
+                    <p class="paper__venue">IEEE Robotics and Automation Practice (RA-P), 2026</p>
+                    <div class="paper__links"><a href="https://doi.org/10.1109/RAP.2026.3676939" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://arxiv.org/pdf/2412.17861" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://www.youtube.com/watch?v=5mSIYuH4Mdk" target="_blank" rel="noopener noreferrer">Video</a></div>
                 </div>
-            </div>
-
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/andps_v2.png" alt="Autonomous Neural Dynamic Policy on a quadruped robot" loading="lazy">
+            </article>
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/andps_v2.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/andps_v2.png" alt="Autonomous Neural Dynamic Policy on a quadruped robot" width="1224" height="872" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">Sensorimotor Learning with Stability Guarantees via Autonomous Neural Dynamic Policies</h3>
+                    <p class="paper-auth"><em>Dionis Totsila</em>, Konstantinos Chatzilygeroudis, Valerio Modugno, Denis Hadjivelichkov, and Dimitrios Kanoulas</p>
+                    <p class="paper__venue">IEEE Robotics and Automation Letters (RA-L), 2025</p>
+                    <div class="paper__links"><a href="https://doi.org/10.1109/LRA.2024.3524878" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://www.youtube.com/watch?v=ZI9-TLSovpQ" target="_blank" rel="noopener noreferrer">Video</a> <a href="https://github.com/NOSALRO/andps" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://nosalro.github.io/andps/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    <a class="paper__clip" href="videos.html#andps" aria-label="Autonomous Neural Dynamic Policies video"><video class="clip" src="assets/clips/andps.mp4" poster="assets/clips/andps.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                 </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        Sensorimotor Learning with Stability Guarantees via Autonomous Neural Dynamic Policies
-                    </div>
-                    <div class="paper-auth">
-                        <em>Dionis Totsila</em>, Konstantinos Chatzilygeroudis, Valerio Modugno, Denis Hadjivelichkov, and Dimitrios Kanoulas
-                    </div>
-                    <span class="meta-label">IEEE Robotics and Automation Letters (RA-L), 2025</span>
-                    <div class="paper-urls">
-                        <a href="https://www.youtube.com/watch?v=ZI9-TLSovpQ" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
-                        <a href="https://github.com/NOSALRO/andps" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://nosalro.github.io/andps/" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
-                    </div>
+            </article>
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/robot_dart.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/robot_dart.png" alt="RobotDART simulator diagram" width="927" height="682" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">RobotDART: a versatile robot simulator for robotics and machine learning researchers</h3>
+                    <p class="paper-auth">Konstantinos Chatzilygeroudis, <em>Dionis Totsila</em>, and Jean-Baptiste Mouret</p>
+                    <p class="paper__venue">Journal of Open Source Software, 2024</p>
+                    <div class="paper__links"><a href="https://joss.theoj.org/papers/10.21105/joss.06771" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/NOSALRO/robot_dart" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://nosalro.github.io/robot_dart/" target="_blank" rel="noopener noreferrer">Website</a></div>
                 </div>
-            </div>
-
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/robot_dart.png" alt="RobotDART simulator diagram" loading="lazy">
-                </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        RobotDART: a versatile robot simulator for robotics and machine learning researchers
-                    </div>
-                    <div class="paper-auth">
-                        Konstantinos Chatzilygeroudis, <em>Dionis Totsila</em>, and Jean-Baptiste Mouret
-                    </div>
-                    <span class="meta-label">Journal of Open Source Software, 2024</span>
-                    <div class="paper-urls">
-                        <a href="https://joss.theoj.org/papers/10.21105/joss.06771" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i></a>
-                        <a href="https://github.com/NOSALRO/robot_dart" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://nosalro.github.io/robot_dart/" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
-                    </div>
-                </div>
-            </div>
+            </article>
 
             <h2 id="conferences">Peer-reviewed Conference Papers</h2>
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/safe_bimanual_teleop.png" alt="Safe bimanual teleoperation concept diagram" loading="lazy">
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/safe_bimanual_teleop.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/safe_bimanual_teleop.png" alt="Safe bimanual teleoperation concept diagram" width="1142" height="908" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">Safe Bimanual Teleoperation with Language-Guided Collision Avoidance</h3>
+                    <p class="paper-auth"><em>Dionis Totsila*</em>, Clemente Donoso*, Enrico Mingo Hoffman, Jean-Baptiste Mouret, Serena Ivaldi
+                        <br>(* indicates equal contribution)</p>
+                    <p class="paper__venue">IEEE Conference on Telepresence, 2025</p>
+                    <div class="paper__links"><a href="https://arxiv.org/pdf/2507.04791" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://www.youtube.com/watch?v=AkiE5izSgMk" target="_blank" rel="noopener noreferrer">Video</a> <a href="https://hucebot.github.io/vlm_safe_teleop_website/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    <a class="paper__clip" href="videos.html#safe-bimanual-teleop" aria-label="Bimanual teleoperation video"><video class="clip" src="assets/clips/teleop.mp4" poster="assets/clips/teleop.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                 </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        Safe Bimanual Teleoperation with Language-Guided Collision Avoidance
-                    </div>
-                    <div class="paper-auth">
-                        <em>Dionis Totsila*</em>, Clemente Donoso*, Enrico Mingo Hoffman, Jean-Baptiste Mouret, Serena Ivaldi
-                        <br>(* indicates equal contribution)
-                    </div>
-                    <span class="meta-label">IEEE Conference on Telepresence, 2025</span>
-                    <div class="paper-urls">
-                        <a href="https://arxiv.org/pdf/2507.04791" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i></a>
-                        <a href="https://www.youtube.com/watch?v=AkiE5izSgMk" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
-                        <a href="https://hucebot.github.io/vlm_safe_teleop_website/" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
-                    </div>
+            </article>
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/words2contact.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/words2contact.png" alt="Words2Contact concept diagram" width="1267" height="881" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">Words2Contact: Identifying Support Contacts from Verbal Instructions Using Foundation Models</h3>
+                    <p class="paper-auth"><em>Dionis Totsila</em>, Quentin Rouxel, Jean-Baptiste Mouret, and Serena Ivaldi</p>
+                    <p class="paper__venue">IEEE-RAS International Conference on Humanoid Robots, 2024</p>
+                    <div class="paper__links"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10769902" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://www.youtube.com/watch?v=txT25hUpBPQ" target="_blank" rel="noopener noreferrer">Video</a> <a href="https://github.com/hucebot/words2contact" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://hucebot.github.io/words2contact_website/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    <a class="paper__clip" href="videos.html#words2contact" aria-label="Words2Contact video"><video class="clip" src="assets/clips/words2contact.mp4" poster="assets/clips/words2contact.jpg" muted loop playsinline preload="none" width="560" height="315"></video></a>
                 </div>
-            </div>
-
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/words2contact.png" alt="Words2Contact concept diagram" loading="lazy">
-                </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        Words2Contact: Identifying Support Contacts from Verbal Instructions Using Foundation Models
-                    </div>
-                    <div class="paper-auth">
-                        <em>Dionis Totsila</em>, Quentin Rouxel, Jean-Baptiste Mouret, and Serena Ivaldi
-                    </div>
-                    <span class="meta-label">IEEE-RAS International Conference on Humanoid Robots, 2024</span>
-                    <div class="paper-urls">
-                        <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10769902" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i></a>
-                        <a href="https://www.youtube.com/watch?v=txT25hUpBPQ" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
-                        <a href="https://github.com/hucebot/words2contact" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://hucebot.github.io/words2contact_website/" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
-                    </div>
-                </div>
-            </div>
+            </article>
 
             <h2 id="workshops">Peer-reviewed Workshop Papers</h2>
-            <div class="card pub-card">
-                <div class="pub-card__media">
-                    <img src="assets/concept_figures/andps_v1.png" alt="Autonomous Neural Dynamic Policy simulation diagram" loading="lazy">
-                </div>
-                <div class="pub-card__body">
-                    <div class="card-title">
-                        End-to-End Stable Imitation Learning via Autonomous Neural Dynamic Policies
-                    </div>
-                    <div class="paper-auth">
-                        <em>Dionis Totsila*</em>, Konstantinos Chatzilygeroudis*, Denis Hadjivelichkov, Valerio Modugno,
+            <article class="paper">
+                <a class="paper__fig" href="assets/concept_figures/andps_v1.png" target="_blank" rel="noopener" aria-label="Open the figure at full size"><img src="assets/concept_figures/andps_v1.png" alt="Autonomous Neural Dynamic Policy simulation diagram" width="1146" height="553" loading="lazy"></a>
+                <div class="paper__body">
+                    <h3 class="paper__title">End-to-End Stable Imitation Learning via Autonomous Neural Dynamic Policies</h3>
+                    <p class="paper-auth"><em>Dionis Totsila*</em>, Konstantinos Chatzilygeroudis*, Denis Hadjivelichkov, Valerio Modugno,
                         Ioannis Hatzilygeroudis, and Dimitrios Kanoulas
-                        <br>(* indicates equal contribution)
-                    </div>
-                    <span class="meta-label">Life-Long Learning with Human Help (L3H2) Workshop, ICRA, 2023</span>
-                    <div class="paper-urls">
-                        <a href="https://arxiv.org/abs/2305.12886" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i></a>
-                    </div>
+                        <br>(* indicates equal contribution)</p>
+                    <p class="paper__venue">Life-Long Learning with Human Help (L3H2) Workshop, ICRA, 2023</p>
+                    <div class="paper__links"><a href="https://arxiv.org/abs/2305.12886" target="_blank" rel="noopener noreferrer">Preprint</a></div>
                 </div>
-            </div>
+            </article>
 
             <h2 id="patents">Patents</h2>
-            <div class="card pub-card pub-card--no-media">
-                <span class="tag">Patent</span>
-                <div class="card-title">
-                    Système d'interaction robotique <span class="meta-label" style="display:inline; margin:0;">(Robotic Interaction System)</span>
+            <article class="paper paper--text">
+                <div class="paper__body">
+                    <h3 class="paper__title"><span lang="fr">Système d’interaction robotique</span> (Robotic Interaction System)</h3>
+                    <p class="paper-auth">D. Totsila, S. Ivaldi, J.-B. Mouret, and C. Donoso Krauss</p>
+                    <p class="paper__venue">Patent FR2513437, filed Nov 17, 2025</p>
+                    <div class="paper__links"><a href="https://hal.science/hal-05420488" target="_blank" rel="noopener noreferrer">Patent on HAL</a></div>
                 </div>
-                <div class="paper-auth">
-                    D. Totsila, S. Ivaldi, J.-B. Mouret, and C. Donoso Krauss
-                </div>
-                <span class="meta-label">Patent FR2513437 · Filed Nov 17, 2025</span>
-                <div class="paper-urls">
-                    <a href="https://hal.science/hal-05420488" class="fa-urls" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
-                </div>
-            </div>
+            </article>
 
             <h2 id="talks">Talks &amp; Presentations</h2>
             <ul class="talks-list">
@@ -268,6 +188,7 @@
             </ul>
         </div>
     </main>
+    <script src="js/clips.js?v=47601b79"></script>
     <script src="js/jump.js?v=f16e6282"></script>
 </body>
 
